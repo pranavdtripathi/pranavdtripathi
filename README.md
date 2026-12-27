@@ -2,7 +2,13 @@
 
 I run [Rabiro](https://rabiro.com), a branding, ads and Shopify agency for D2C brands. We have built 150 Shopify stores and managed more than ₹18 crore in Meta ad spend since 2022.
 
-On GitHub you'll find the web side of that work: marketing sites, landing pages and portfolios. Most client code stays in private repositories.
+On GitHub you'll find the web side of that work: marketing sites, landing pages, portfolios and an open-source Shopify app. Most client code stays in private repositories.
+
+## Open source
+
+**[Perkstead](https://github.com/pranavdtripathi/perkstead)** is a free, self-hosted loyalty app for Shopify, with coins, tiers, referrals and store credit. Built with [@raj-thakur-dev](https://github.com/raj-thakur-dev) and MIT licensed. It's an early version, so try it on a development store first.
+
+[![Perkstead rewards page with sample data](https://raw.githubusercontent.com/pranavdtripathi/perkstead/main/docs/screenshot.jpg)](https://github.com/pranavdtripathi/perkstead)
 
 ## Selected work
 
